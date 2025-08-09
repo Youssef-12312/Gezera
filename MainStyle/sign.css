@@ -1,0 +1,168 @@
+/* Reset أساسي */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Tektur', sans-serif;
+  height: 100vh;
+  display: flex;
+  flex-direction: row;
+}
+
+
+
+.background-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+background-color: #00363cd0;
+  z-index: 0;
+  transform: skewY(13deg);
+}.sign {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+}
+
+.container {
+  width: 80%;
+  max-width: 400px;
+}
+
+.form-side {
+  background: white;
+  padding: 30px;
+  position: relative;
+  z-index: 1;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+h2 {
+  margin-bottom: 20px;
+  text-align: center;
+  color: #00363c;
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  background: #fff;
+}
+
+.input-group i {
+  margin-right: 10px;
+  color: #00363c;
+}
+
+.input-group input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 16px;
+  background: transparent;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #00363c;
+  color: white;
+  font-weight: 800;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background: transparent;
+  color: #00363c;
+    transform: scale(1.05);
+
+}
+
+.switch {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.switch a {
+  color: #00363c;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Responsive للموبايل */
+@media (max-width: 768px) {
+  body {
+    flex-direction: column;
+    margin-top: 204px;
+    
+  }
+
+  .imagelap {
+    width: 100%;
+    height: 40vh;
+  }
+
+  .sign {
+    width: 100%;
+    height: 60vh;
+  }
+}
+.intro {
+  text-align: center;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.intro h2 {
+  font-size: 28px;
+  color: #00363c;
+  margin-bottom: 10px;
+}
+
+.logo-drop {
+  width: 100px;
+  opacity: 0;
+  transform: translateY(-100px); 
+  animation: dropDown 1.5s ease-out forwards, floatUpDown 5s ease-in-out infinite;
+  animation-delay: 0s, 1.5s; 
+}
+
+
+
+@keyframes dropDown {
+  from {
+    transform: translateY(-100px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes floatUpDown {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+
